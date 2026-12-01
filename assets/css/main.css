@@ -2650,6 +2650,51 @@
 		border-color: #e8a838;
 	}
 
+/* SPHERE Companion Library */
+
+	.library-text {
+		max-width: 46em;
+		margin: 0 auto 2em;
+		text-align: left;
+	}
+
+	.library-figure {
+		max-width: 920px;
+		margin: 0 auto 2.5em;
+	}
+
+	.library-figure-tall {
+		max-width: 720px;
+	}
+
+	.library-figure img {
+		display: block;
+		width: 100%;
+		height: auto;
+		background: #ffffff;
+		border-radius: 8px;
+		padding: 0.75em;
+		box-sizing: border-box;
+	}
+
+	.library-figure a {
+		display: block;
+		border-radius: 8px;
+		transition: box-shadow 0.25s ease;
+	}
+
+	.library-figure a:hover {
+		box-shadow: 0 0 18px rgba(232, 168, 56, 0.35);
+	}
+
+	.library-figure figcaption {
+		margin-top: 0.75em;
+		color: #9ca3af;
+		font-size: 0.875em;
+		line-height: 1.6;
+		text-align: left;
+	}
+
 /* Contact */
 
 	#contact dl {

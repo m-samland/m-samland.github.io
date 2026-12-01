@@ -39,6 +39,7 @@
 								<li><a href="#publications" id="publications-link"><span class="icon fa-book">Publications</span></a></li>
 								<li><a href="#observing" id="observing-link"><span class="icon fa-binoculars">Observing Programs</span></a></li>
 								<li><a href="#codes" id="codes-link"><span class="icon fa-code">Codes</span></a></li>
+								<li><a href="#library" id="library-link"><span class="icon fa-database">Companion Library</span></a></li>
 								<li><a href="#cvabout" id="cvabout-link"><span class="icon fa-user">CV / About me</span></a></li>
 								<li><a href="#contact" id="contact-link"><span class="icon fa-envelope">Contact</span></a></li>
 								<li><a href="#japanese" id="japanese-link"><span class="icon fa-comment">Learning Japanese</span></a></li>
@@ -210,7 +211,7 @@
 											<h3 class="code-name">spherical</h3>
 											<div class="code-badges">
 												<span class="code-badge code-badge-instrument">VLT/SPHERE</span>
-												<span class="code-badge code-badge-review">Under review at JOSS</span>
+												<span class="code-badge code-badge-reviewed">Accepted in JOSS</span>
 											</div>
 										</div>
 										<p class="code-desc">VLT/SPHERE observation database &amp; IFS data analysis pipeline. Reduces raw detector data to calibrated spectral cubes using forward modeling, with built-in TRAP integration for planet detection.</p>
@@ -289,6 +290,39 @@
 								</div>
 
 							</div>
+						</div>
+					</section>
+
+				<!-- SPHERE Companion Library -->
+					<section id="library" class="three">
+						<div class="container">
+							<header>
+								<h2>SPHERE Companion Library</h2>
+								<p>A uniform recalibration of the directly imaged companions in the VLT/SPHERE archive.</p>
+							</header>
+
+							<div class="library-text">
+								<p>With <a href="#codes">spherical</a> I reduced the SPHERE archive observations of substellar companions with one pipeline version and one set of calibrations. The library contains the IFS spectra, the IRDIS photometry and the astrometry of every detected epoch with its full covariance, ready for orbit fitting.</p>
+								<p>The first release covers 29 companions of the ExoGRAVITY sample with 353 astrometric epochs, and later releases will extend it to all known companions imaged with SPHERE. The complete data set will be published as one Zenodo archive together with the paper (Samland, in prep.).</p>
+							</div>
+
+							<figure class="library-figure">
+								<picture>
+									<source srcset="images/library/cmd.webp" type="image/webp" />
+									<img src="images/library/cmd.png" width="1500" height="920" loading="lazy" alt="Two color-magnitude diagrams of absolute K1 magnitude against K1-K2 and H2-K1 color. The library companions, from 51 Eri b to PZ Tel b, are plotted against field M, L and T dwarfs, young field objects and 20 Myr AMES-Cond and AMES-Dusty isochrones." />
+								</picture>
+								<figcaption>Color-magnitude diagrams of the library companions from IRDIS K1, K2 and IFS H2 photometry, compared with field brown dwarfs and 20&nbsp;Myr evolutionary models.</figcaption>
+							</figure>
+
+							<figure class="library-figure library-figure-tall">
+								<a href="images/library/astrometric_gallery.png" aria-label="Astrometric gallery at full resolution">
+									<picture>
+										<source srcset="images/library/astrometric_gallery.webp" type="image/webp" />
+										<img src="images/library/astrometric_gallery_web.png" width="1100" height="1828" loading="lazy" alt="Grid of 28 panels, one per companion, showing the position of the companion relative to its star at each SPHERE epoch from 2015 onward, together with GRAVITY and published astrometry and orbits drawn from the posterior." />
+									</picture>
+								</a>
+								<figcaption>Astrometry of every detected SPHERE epoch for the companions of the first release, with GRAVITY and published astrometry and orbits drawn from the posterior. Select the image for the full resolution.</figcaption>
+							</figure>
 						</div>
 					</section>
 
